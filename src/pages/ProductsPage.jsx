@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CATEGORIES, PRODUCTS, SIZE_GUIDE, TECH_FEATURES } from '../data/siteData';
+import { CATEGORIES, PAGE_IMAGES, PRODUCTS, SIZE_GUIDE, TECH_FEATURES } from '../data/siteData';
 import ProductCard from '../components/ProductCard';
 
 export default function ProductsPage() {
@@ -35,6 +35,15 @@ export default function ProductsPage() {
           {filteredProducts.map((product) => (
             <ProductCard key={product.code} product={product} />
           ))}
+        </div>
+
+        <div className="grid-2 mb-48">
+          <div className="card visual-card">
+            <img src={PAGE_IMAGES.lineup} alt="제품 라인업 200~1100 및 사이즈 안내" className="sheet-img" />
+          </div>
+          <div className="card visual-card">
+            <img src={PAGE_IMAGES.tech} alt="닥터 서포트 제품 경쟁력 및 핵심 기술" className="sheet-img" />
+          </div>
         </div>
 
         <h2 className="mb-16">핵심 기술 및 차별화</h2>

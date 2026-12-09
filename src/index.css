@@ -532,3 +532,14 @@ a {
     align-items: flex-start;
   }
 }
+
+.visual-card {
+  padding: 12px;
+}
+
+.sheet-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}

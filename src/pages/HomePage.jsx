@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BRAND_INFO, KEY_METRICS, PRODUCTS, TECH_FEATURES } from '../data/siteData';
+import { BRAND_INFO, KEY_METRICS, PAGE_IMAGES, PRODUCTS, TECH_FEATURES } from '../data/siteData';
 import ProductCard from '../components/ProductCard';
 
 export default function HomePage() {
@@ -19,7 +19,7 @@ export default function HomePage() {
             </p>
             <div className="btn-group">
               <Link to="/products" className="btn btn-primary">제품 라인업 보기</Link>
-              <Link to="/contact" className="btn btn-secondary">OEM · 수출 · 제휴 문의</Link>
+              <Link to="/company" className="btn btn-secondary">회사소개 보기</Link>
             </div>
           </div>
           <div className="hero-card">
@@ -52,6 +52,25 @@ export default function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
+              <h2>브랜드 포스터 및 구성 목차</h2>
+              <p>닥터 서포트 주요 현황과 섹션별 안내 자료</p>
+            </div>
+          </div>
+          <div className="grid-2">
+            <div className="card visual-card">
+              <img src={PAGE_IMAGES.mainPoster} alt="닥터 서포트 메인 브랜드 포스터" className="sheet-img" />
+            </div>
+            <div className="card visual-card">
+              <img src={PAGE_IMAGES.toc} alt="닥터 서포트 전체 목차 안내" className="sheet-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <div>
               <h2>주요 부위별 보호대 라인업</h2>
               <p>코드 200번대부터 1100번대까지 부위별 맞춤 설계</p>
             </div>
@@ -65,7 +84,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-alt">
         <div className="container">
           <div className="section-head">
             <div>

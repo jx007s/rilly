@@ -1,5 +1,5 @@
 import React from 'react';
-import { BRAND_INFO, KEY_METRICS } from '../data/siteData';
+import { BRAND_INFO, KEY_METRICS, PAGE_IMAGES } from '../data/siteData';
 
 export default function CompanyPage() {
   return (
@@ -38,7 +38,7 @@ export default function CompanyPage() {
         </div>
 
         <h2 className="mb-16">수상 · 지식재산권 · 사회적 가치</h2>
-        <div className="metrics-grid">
+        <div className="metrics-grid mb-32">
           {KEY_METRICS.map((item) => (
             <div className="card metric-card" key={item.label}>
               <span className="metric-label">{item.label}</span>
@@ -46,6 +46,15 @@ export default function CompanyPage() {
               <p>{item.desc}</p>
             </div>
           ))}
+        </div>
+
+        <div className="grid-2">
+          <div className="card visual-card">
+            <img src={PAGE_IMAGES.company} alt="회사 소개 및 대표 인사말 자료" className="sheet-img" />
+          </div>
+          <div className="card visual-card">
+            <img src={PAGE_IMAGES.awards} alt="수상 내역, 특허 219건 및 사회공헌 자료" className="sheet-img" />
+          </div>
         </div>
       </div>
     </div>

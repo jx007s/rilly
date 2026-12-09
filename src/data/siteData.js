@@ -11,6 +11,18 @@ export const BRAND_INFO = {
   origin: 'MADE IN KOREA',
 };
 
+export const PAGE_IMAGES = {
+  mainPoster: '/images/01-main-poster.jpg',
+  toc: '/images/11-toc.webp',
+  company: '/images/21-company.jpg',
+  awards: '/images/31-awards.jpg',
+  tech: '/images/41-tech.jpg',
+  lineup: '/images/51-lineup.jpg',
+  strategy: '/images/61-strategy.jpg',
+  marketing: '/images/71-marketing.jpg',
+  finance: '/images/81-finance.jpg',
+};
+
 export const KEY_METRICS = [
   { label: '정부 포상', value: '대통령상 1회 · 장관상 20회', desc: '기술력과 산업 공로 인정' },
   { label: '지식재산권', value: '총 219건 등록', desc: '독자적 설계 및 구조 기술 보유' },
@@ -131,10 +143,10 @@ export const FAQS = [
   },
   {
     q: 'OEM 생산 및 해외 수출·바이어 상담도 가능한가요?',
-    a: '네, 국내외 유통 확대 및 OEM 생산 공급, 글로벌 수출·파트너십 문의를 별도로 접수하고 있습니다.',
+    a: '네, 국내외 유통 확대 및 OEM 생산 공급, 글로벌 수출·파트너십 문의를 받고 있습니다.',
   },
   {
-    q: '문의는 어디로 접수하나요?',
-    a: '문의하기 페이지에서 유형을 선택해 접수하시거나, 대표 연락처(010-8518-6395 / drsupport@naver.com)로 연락하실 수 있습니다.',
+    q: '상담 및 자료 요청은 어떻게 하나요?',
+    a: '대표 연락처(010-8518-6395) 또는 이메일(drsupport@naver.com)을 통해 직접 연락하실 수 있습니다.',
   },
 ];

@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 export default function ProductCard({ product }) {
   return (
@@ -15,13 +14,6 @@ export default function ProductCard({ product }) {
           <li key={pt}>✓ {pt}</li>
         ))}
       </ul>
-      <Link
-        to="/contact"
-        state={{ defaultType: '제품 문의', defaultSubject: `[${product.code}] ${product.name} 문의` }}
-        className="btn btn-outline btn-sm"
-      >
-        제품 문의하기
-      </Link>
     </article>
   );
 }

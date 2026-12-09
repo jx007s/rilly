@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ROADMAP_STAGES } from '../data/siteData';
+import { BRAND_INFO, PAGE_IMAGES, ROADMAP_STAGES } from '../data/siteData';
 
 export default function IrPage() {
   return (
@@ -24,18 +24,17 @@ export default function IrPage() {
           ))}
         </div>
 
+        <div className="card visual-card mb-40">
+          <img src={PAGE_IMAGES.finance} alt="재무 계획 및 수익 모델 자료" className="sheet-img" />
+        </div>
+
         <div className="card ir-notice">
-          <h3>상세 투자 제안서 및 재무·인증 자료 요청</h3>
+          <h3>상세 투자 제안서 및 재무·인증 자료 안내</h3>
           <p>
-            상세 IR 자료, 특허·인증 증빙, 전략적 투자 및 제휴 조건은 검토 절차를 거쳐 별도로 안내해 드립니다.
+            상세 IR 자료, 특허·인증 증빙, 전략적 투자 및 제휴 조건은{' '}
+            <strong>{BRAND_INFO.email}</strong> 또는 <strong>{BRAND_INFO.phone}</strong>으로 안내해 드립니다.
           </p>
-          <Link
-            to="/contact"
-            state={{ defaultType: '투자·IR 문의', defaultSubject: '투자 제안 및 상세 자료 요청' }}
-            className="btn btn-primary"
-          >
-            투자·IR 자료 문의
-          </Link>
+          <Link to="/contact" className="btn btn-primary">연락처 확인</Link>
         </div>
       </div>
     </div>
